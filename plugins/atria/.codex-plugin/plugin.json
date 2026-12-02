@@ -1,18 +1,18 @@
 {
   "name": "atria",
-  "version": "1.2.3",
-  "description": "Atria creative intelligence for AI coding agents: search the ad library, read competitors, analyze your own ad accounts, and go from finding to concept to brief to finished copy with skills that share one workspace.",
+  "version": "1.3.0",
+  "description": "Atria creative intelligence for AI coding agents: search the ad library, read competitors, analyze your own ad accounts, go from finding to concept to brief to finished copy, and launch ads to your Meta ad account, with skills that share one workspace.",
   "author": { "name": "Atria", "url": "https://tryatria.com" },
   "homepage": "https://docs.tryatria.com",
   "repository": "https://github.com/JoinScenius/atria-plugins",
   "license": "MIT",
-  "keywords": ["atria", "advertising", "creative", "ads", "competitor", "mcp"],
+  "keywords": ["atria", "advertising", "creative", "ads", "competitor", "meta-ads", "ad-launch", "mcp"],
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "Atria",
-    "shortDescription": "Ad library, competitor tracking, and ad-account analysis",
-    "longDescription": "Search Atria's ad library, track competitor advertisers, and analyze performance for connected Facebook and TikTok ad accounts. Bundled skills cover the weekly account report, competitor teardowns and swipe files; the Skill Hub loads everything else Atria publishes.",
+    "shortDescription": "Ad library, competitor tracking, ad-account analysis, and Meta ad launch",
+    "longDescription": "Search Atria's ad library, track competitor advertisers, analyze performance for connected Facebook and TikTok ad accounts, and launch image, video and carousel ads to a connected Meta ad account after you approve the draft. Bundled skills cover the weekly account report, competitor teardowns and swipe files; the Skill Hub loads everything else Atria publishes.",
     "developerName": "Atria",
     "category": "Business & Operations",
     "capabilities": ["Read", "Write"],
@@ -24,7 +24,7 @@
     "defaultPrompt": [
       "Weekly report for my ad account: last complete week versus the week before",
       "Tear down what my top competitor is running right now",
-      "Build a swipe file of UGC testimonial ads in my category"
+      "Launch my newest brand images to my Prospecting ad set; show me the draft first"
     ],
     "screenshots": []
   }

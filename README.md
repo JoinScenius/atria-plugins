@@ -1,7 +1,7 @@
 <h1 align="center">Atria Plugin</h1>
 
 <p align="center">
-  <b>Creative intelligence for advertising, in your AI agent. Search the ad library, track competitors, and read your own ad accounts, with skills that carry a finding through to finished copy.</b>
+  <b>Creative intelligence for advertising, in your AI agent. Search the ad library, track competitors, read your own ad accounts, and launch ads to Meta, with skills that carry a finding through to finished copy.</b>
 </p>
 
 <p align="center">
@@ -77,8 +77,10 @@ server's MCP Registry record is [`server.json`](server.json).
 
 ## What's included
 
-- **The Atria MCP server**: tools for the ad library, competitors, your ad accounts, ad boards and
-  notes. The full list is in the [documentation](https://docs.tryatria.com).
+- **The Atria MCP server**: tools for the ad library, competitors, your ad accounts, ad boards,
+  notes, and launching ads to your Meta ad account. Launching needs the Atria Plus plan or higher;
+  the [launch guide](https://docs.tryatria.com/docs/mcp-launch) covers it. The full list is in the
+  [documentation](https://docs.tryatria.com).
 - **Skills**:
   - `setup` checks the connection and runs a read-only test. Run it first.
   - `account-weekly-report` reports on one of your ad accounts, week over week.

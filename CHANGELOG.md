@@ -3,6 +3,19 @@
 All notable changes to the Atria plugin are recorded here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions follow semver.
 
+## [1.3.0] - 2026-12-01
+
+### Changed
+
+- The listings say what the Atria MCP server already does: launch single
+  image, video and carousel ads to a connected Meta ad account. The agent
+  builds a draft, shows it, and publishes only after you approve; ads are
+  created active. Launching needs the Atria Plus plan or higher. See the
+  [launch guide](https://docs.tryatria.com/docs/mcp-launch).
+- Codex's third example prompt is now a launch instead of a swipe file, and
+  the MCP Registry record moves to 1.2.0. The skills and MCP connection are
+  unchanged.
+
 ## [1.2.3] - 2026-11-24
 
 ### Changed
